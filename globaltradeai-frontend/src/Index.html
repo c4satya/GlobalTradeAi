@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GlobalTradeAI Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌍 GlobalTradeAI – Intelligent Export Dashboard</h1>
+
+    <div class="card">
+        <h2>Smart Export Onboarding</h2>
+
+        <div class="grid">
+            <input id="product" placeholder="Product Description">
+            <input id="country" placeholder="Destination Country">
+            <input id="quantity" type="number" placeholder="Quantity">
+            <input id="cost" type="number" placeholder="Product Cost">
+        </div>
+
+        <button onclick="runAnalysis()">Run AI Export Analysis</button>
+    </div>
+
+    <div id="results" class="hidden">
+
+        <div class="dashboard-grid">
+
+            <div class="card">
+                <h3>Risk Score</h3>
+                <div id="riskCircle" class="risk-circle">0</div>
+            </div>
+
+            <div class="card">
+                <h3>Cost Estimation</h3>
+                <p>Freight: <span id="freight"></span></p>
+                <p>Import Duty: <span id="duty"></span></p>
+                <p>Total Cost: <span id="total"></span></p>
+            </div>
+
+            <div class="card">
+                <h3>Logistics & Timeline</h3>
+                <p>Estimated Delivery: <span id="time"></span> days</p>
+                <p>Best Route: <span id="route"></span></p>
+                <p>Best Incoterm: <span id="incoterm"></span></p>
+                <p>Best Payment: <span id="payment"></span></p>
+            </div>
+
+            <div class="card full-width">
+                <h3>Compliance & License</h3>
+                <p>HS Code: <span id="hs"></span></p>
+                <ul id="licenses"></ul>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
